@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>杨婧蕾的个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background-color: white;
+            padding: 40px 60px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #c3cfe2;
+            padding-bottom: 15px;
+        }
+
+        .info-list {
+            list-style: none;
+            text-align: left;
+            display: inline-block;
+        }
+
+        .info-list li {
+            margin: 15px 0;
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        .info-list span {
+            font-weight: bold;
+            color: #4a90e2;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>杨婧蕾</h1>
+        <div class="subtitle">个人主页</div>
+        
+        <ul class="info-list">
+            <li><span>班级：</span>计算机25-3</li>
+            <li><span>学号：</span>202540280227</li>
+            <li><span>专业：</span>计算机科学与技术</li>
+            <li><span>爱好：</span>探索新技术、阅读、听音乐</li>
+        </ul>
+    </div>
+
+</body>
+</html>
